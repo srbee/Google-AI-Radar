@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-30T08:38:28.505706+00:00",
+  "updated": "2026-12-01T02:30:06.688548+00:00",
   "items": [
+    {
+      "id": "rss:8aca65860ea3c350",
+      "date": "2026-11-30",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "How agents are reshaping software engineering",
+      "desc": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "id": "rss:35b69391322d1f0f",
+      "date": "2026-11-30",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "desc": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
     {
       "id": "rss:8d6c7c64bc859895",
       "date": "2026-11-24",
