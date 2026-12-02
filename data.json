@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-01T02:30:06.688548+00:00",
+  "updated": "2026-12-02T02:57:01.289673+00:00",
   "items": [
+    {
+      "id": "rss:5568840391b08b4b",
+      "date": "2026-12-01",
+      "cat": "science",
+      "source": "Google DeepMind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "desc": "",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "id": "rss:64c64f6e043c2a3e",
+      "date": "2026-12-01",
+      "cat": "deepmind",
+      "source": "Google DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "desc": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
     {
       "id": "rss:8aca65860ea3c350",
       "date": "2026-11-30",
