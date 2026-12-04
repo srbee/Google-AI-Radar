@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-03T07:44:56.467759+00:00",
+  "updated": "2026-12-04T08:01:20.558095+00:00",
   "items": [
+    {
+      "id": "rss:cc1f9018dde7f1ad",
+      "date": "2026-12-03",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "desc": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "rss:37e2b0d2c2bfc499",
+      "date": "2026-12-03",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in November 2026",
+      "desc": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "id": "rss:7269235ed2cd95bd",
+      "date": "2026-12-03",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "desc": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
     {
       "id": "rss:5568840391b08b4b",
       "date": "2026-12-01",
@@ -117,6 +144,15 @@
       "title": "Introducing Gemini 4 Neon",
       "desc": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+    },
+    {
+      "id": "rss:10efd2d033faf6b0",
+      "date": "2026-11-18",
+      "cat": "models",
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "desc": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
     },
     {
       "id": "rss:357d085ae06f4ca2",
