@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T08:30:31.162667+00:00",
+  "updated": "2026-12-08T02:15:43.660473+00:00",
   "items": [
+    {
+      "id": "rss:be4a6b22ba43fe0b",
+      "date": "2026-12-07",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "desc": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
     {
       "id": "rss:cc1f9018dde7f1ad",
       "date": "2026-12-03",
