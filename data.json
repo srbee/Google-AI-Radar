@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T02:15:43.660473+00:00",
+  "updated": "2026-12-08T18:43:01.610095+00:00",
   "items": [
+    {
+      "id": "rss:6beea8712156a3d5",
+      "date": "2026-12-08",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "desc": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+      "id": "rss:2539737451c2a10a",
+      "date": "2026-12-08",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "desc": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
     {
       "id": "rss:be4a6b22ba43fe0b",
       "date": "2026-12-07",
