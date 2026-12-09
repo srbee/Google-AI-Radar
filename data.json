@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:43:01.610095+00:00",
+  "updated": "2026-12-09T11:38:35.992146+00:00",
   "items": [
     {
       "id": "rss:6beea8712156a3d5",
@@ -18,6 +18,15 @@
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "desc": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "id": "rss:00e8920eed20fc3b",
+      "date": "2026-12-08",
+      "cat": "models",
+      "source": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "desc": "",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
       "id": "rss:be4a6b22ba43fe0b",
