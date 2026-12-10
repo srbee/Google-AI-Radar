@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-09T11:38:35.992146+00:00",
+  "updated": "2026-12-10T03:17:06.691959+00:00",
   "items": [
+    {
+      "id": "rss:ede7fc8631d5ca63",
+      "date": "2026-12-09",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "desc": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "rss:3c6f4e3927621459",
+      "date": "2026-12-09",
+      "cat": "research",
+      "source": "Google AI Blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "desc": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    },
     {
       "id": "rss:6beea8712156a3d5",
       "date": "2026-12-08",
