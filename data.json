@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T23:01:49.784030+00:00",
+  "updated": "2026-12-11T15:20:40.707578+00:00",
   "items": [
+    {
+      "id": "rss:34019ad7991090f0",
+      "date": "2026-12-11",
+      "cat": "deepmind",
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "desc": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
     {
       "id": "rss:d6611e3edd57f223",
       "date": "2026-12-10",
@@ -36,6 +45,24 @@
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "desc": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    {
+      "id": "rss:1bfd07aab824218a",
+      "date": "2026-12-10",
+      "cat": "deepmind",
+      "source": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "desc": "",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "id": "rss:59e896b56ef6c7f0",
+      "date": "2026-12-10",
+      "cat": "science",
+      "source": "Google DeepMind",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "desc": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     },
     {
       "id": "rss:ede7fc8631d5ca63",
