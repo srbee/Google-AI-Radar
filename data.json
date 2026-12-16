@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:06:34.792162+00:00",
+  "updated": "2026-12-16T08:40:52.370194+00:00",
   "items": [
     {
       "id": "rss:77ed80f7ef22c572",
@@ -9,6 +9,33 @@
       "title": "3 things we learned from 60 million AI interactions",
       "desc": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "id": "rss:cfa097ca476c4874",
+      "date": "2026-12-15",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "A more helpful creative agent in Google Flow",
+      "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "id": "rss:4655025a19186470",
+      "date": "2026-12-15",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "rss:a4534d543522bc17",
+      "date": "2026-12-15",
+      "cat": "research",
+      "source": "Google AI Blog",
+      "title": "How scientists really use AI, according to new data",
+      "desc": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
     },
     {
       "id": "rss:34019ad7991090f0",
