@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-17T13:23:57.709355+00:00",
+  "updated": "2026-12-17T22:13:45.703185+00:00",
   "items": [
+    {
+      "id": "rss:68b223ca4c39b4c8",
+      "date": "2026-12-17",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "desc": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "id": "rss:839530fbda4853bd",
+      "date": "2026-12-17",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "desc": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "id": "rss:9536f9f14d7960b7",
+      "date": "2026-12-17",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "What artists taught us about creative tools in 2026",
+      "desc": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
     {
       "id": "rss:49d14c1f92e54aec",
       "date": "2026-12-16",
