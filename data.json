@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:27:45.686784+00:00",
+  "updated": "2026-12-19T21:27:29.021951+00:00",
   "items": [
     {
       "id": "rss:2311d667b1478598",
@@ -234,6 +234,15 @@
       "title": "Nano Banana 3 brings precise creative control to your images",
       "desc": "",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "id": "rss:d0e0c3863b688bce",
+      "date": "2026-12-08",
+      "cat": "models",
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini Helium",
+      "desc": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/"
     },
     {
       "id": "rss:be4a6b22ba43fe0b",
