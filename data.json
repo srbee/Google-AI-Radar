@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T22:25:56.482299+00:00",
+  "updated": "2026-12-28T06:53:31.513220+00:00",
   "items": [
+    {
+      "id": "rss:7ae5d5093d752f77",
+      "date": "2026-12-27",
+      "cat": "models",
+      "source": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "desc": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
     {
       "id": "rss:f3e7113f70edab9f",
       "date": "2026-12-22",
