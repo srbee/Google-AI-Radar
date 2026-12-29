@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T07:21:08.599178+00:00",
+  "updated": "2026-12-29T20:06:50.772148+00:00",
   "items": [
+    {
+      "id": "rss:17a126bdef40b599",
+      "date": "2026-12-29",
+      "cat": "models",
+      "source": "Google AI Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "desc": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "id": "rss:8f5e311dbe3680de",
+      "date": "2026-12-29",
+      "cat": "products",
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "desc": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
     {
       "id": "rss:4489be778a72fadf",
       "date": "2026-12-28",
